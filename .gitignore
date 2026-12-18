@@ -32,6 +32,19 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# Local personal documents
+/.career16/
+
+# Keep complete case solutions, grading SQL and spoiler fixtures private.
+/supabase/seeds/
+/supabase/migrations/
+/supabase/tests/*
+!/supabase/tests/notes.mjs
+/docs/last-exhibition.md
+/docs/test-report.md
+/app/play/choices.ts
 
 # vercel
 .vercel
